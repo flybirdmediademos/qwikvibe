@@ -1,8 +1,8 @@
-# Prevent staging/preview Cloudflare Pages URLs from ever being indexed
+# Prevent staging/preview Cloudflare Pages & Workers URLs from ever being indexed
 https://*.pages.dev/*
   X-Robots-Tag: noindex, nofollow
 
-http://*.pages.dev/*
+https://*.workers.dev/*
   X-Robots-Tag: noindex, nofollow
 
 # Never index admin or 404
