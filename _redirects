@@ -1,6 +1,4 @@
-# Cloudflare Pages redirects & clean SPA/static route handling
+# Cloudflare redirects & 301 rules
 # Add permanent 301 redirects here whenever an existing URL changes:
 # /old-path  /new-path  301
 
-# Admin SPA fallback
-/admin/*  /admin/index.html  200
