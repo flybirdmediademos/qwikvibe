@@ -1,0 +1,32 @@
+# Environment & config secrets
+.env
+.env.*
+!.env.example
+config.php
+
+# Databases & raw SQL dumps (allow versioned migrations & seed)
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite*
+*.sql
+!database/migrations/
+!database/migrations/**
+!database/seed.sql
+
+# Customer uploads & user data
+uploads/
+customer/
+customers/
+
+# Dependencies & build tooling
+node_modules/
+vendor/
+.shopify/
+
+# Archives, logs & IDE/OS clutter
+*.zip
+*.log
+.vscode/sftp.json
+.DS_Store
+Thumbs.db

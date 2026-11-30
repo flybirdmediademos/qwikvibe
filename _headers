@@ -1,0 +1,19 @@
+# Prevent staging/preview Cloudflare Pages URLs from ever being indexed
+https://*.pages.dev/*
+  X-Robots-Tag: noindex, nofollow
+
+http://*.pages.dev/*
+  X-Robots-Tag: noindex, nofollow
+
+# Never index admin or 404
+/admin/*
+  X-Robots-Tag: noindex, nofollow
+
+/404.html
+  X-Robots-Tag: noindex, nofollow
+
+# Baseline security headers for all routes
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN

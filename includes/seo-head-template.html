@@ -1,0 +1,51 @@
+<!--
+  Shared SEO Head & Layout Foundation Template for Any New Static Page
+  Replace {{PAGE_TITLE}}, {{PAGE_DESCRIPTION}}, {{PAGE_PATH}}, and {{OG_IMAGE}}.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>{{PAGE_TITLE}} | Qwikvibe</title>
+  <meta name="description" content="{{PAGE_DESCRIPTION}}" />
+  <link rel="canonical" href="https://qwikvibe.flybirdmedia.store{{PAGE_PATH}}" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="icon" href="/Qwikvibe%20(2)-09.png" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="{{PAGE_TITLE}} | Qwikvibe" />
+  <meta property="og:description" content="{{PAGE_DESCRIPTION}}" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://qwikvibe.flybirdmedia.store{{PAGE_PATH}}" />
+  <meta property="og:site_name" content="Qwikvibe" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:image" content="https://qwikvibe.flybirdmedia.store/banner%202.png" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{{PAGE_TITLE}} | Qwikvibe" />
+  <meta name="twitter:description" content="{{PAGE_DESCRIPTION}}" />
+  <meta name="twitter:image" content="https://qwikvibe.flybirdmedia.store/banner%202.png" />
+
+  <!-- Runtime Tracking Config (GTM loads ONLY on qwikvibe.flybirdmedia.store when gtmId is filled) -->
+  <script>
+    window.QWIKVIBE_CONFIG = {
+      liveHost: 'qwikvibe.flybirdmedia.store',
+      gtmId: ''
+    };
+  </script>
+  <script src="/assets/js/tracking.js" defer></script>
+  <script src="/assets/js/seo-schema.js" defer></script>
+</head>
+<body>
+  <main>
+    <!-- Exactly ONE H1 per page -->
+    <h1>{{PAGE_HEADING}}</h1>
+
+    <!-- Images must always include descriptive alt text, width, height, and loading="lazy" (except above-the-fold hero) -->
+    <!-- <img src="/assets/images/example.webp" alt="Descriptive alt text" width="800" height="600" loading="lazy" /> -->
+  </main>
+</body>
+</html>

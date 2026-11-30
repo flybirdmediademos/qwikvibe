@@ -1,0 +1,16 @@
+{
+  "name": "Qwikvibe",
+  "short_name": "Qwikvibe",
+  "description": "India's 1st Monkfruit-Infused Whey Protein Oats",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1a1a1a",
+  "icons": [
+    {
+      "src": "/Qwikvibe%20(2)-09.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
